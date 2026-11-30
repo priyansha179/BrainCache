@@ -108,9 +108,15 @@ export default function AIScreen() {
           </View>
 
           <View style={styles.headerText}>
-            <Text style={styles.eyebrow}>YOUR PERSONAL KNOWLEDGE COMPANION</Text>
+            <Text style={styles.eyebrow}>YOUR PERSONAL AI ASSISTANT</Text>
             <Text style={styles.title}>Ask BrainCache</Text>
+            <Text style={styles.headerSubtitle}>Answers grounded in your saved knowledge</Text>
           </View>
+          {messages.length > 0 && (
+            <Pressable onPress={() => setMessages([])} style={styles.newChatButton} accessibilityRole="button">
+              <Text style={styles.newChatText}>New chat</Text>
+            </Pressable>
+          )}
         </View>
 
         <ScrollView
@@ -127,8 +133,7 @@ export default function AIScreen() {
               </Text>
 
               <Text style={styles.welcomeDescription}>
-                Ask questions about your saved knowledge. BrainCache AI will
-                search your relevant notes and use them to prepare an answer.
+                Ask about information you've saved. BrainCache searches your notes and uses relevant sources to shape its answers.
               </Text>
 
               <Text style={styles.suggestionHeading}>TRY ASKING</Text>
@@ -212,7 +217,7 @@ export default function AIScreen() {
         <View style={styles.inputContainer}>
           <TextInput
             style={styles.input}
-            placeholder="Ask a question about your notes..."
+            placeholder="Message BrainCache..."
             placeholderTextColor={colors.muted}
             value={question}
             onChangeText={setQuestion}
@@ -275,6 +280,22 @@ const styles = StyleSheet.create({
   },
   headerText: {
     flex: 1,
+  },
+  headerSubtitle: {
+    color: colors.secondary,
+    fontSize: 10,
+    marginTop: 3,
+  },
+  newChatButton: {
+    backgroundColor: colors.primarySoft,
+    paddingHorizontal: 11,
+    paddingVertical: 8,
+    borderRadius: radius.pill,
+  },
+  newChatText: {
+    color: colors.primaryDark,
+    fontSize: 10,
+    fontWeight: '700',
   },
   eyebrow: {
     fontSize: 9,
@@ -368,7 +389,8 @@ const styles = StyleSheet.create({
     borderBottomLeftRadius: radius.sm,
   },
   errorBubble: {
-    backgroundColor: colors.danger,
+    backgroundColor: colors.warningSoft,
+    borderColor: colors.warningSoft,
   },
   messageText: {
     color: colors.ink,
@@ -379,7 +401,7 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
   },
   errorText: {
-    color: '#FFFFFF',
+    color: colors.ink,
   },
   sources: {
     borderTopWidth: 1,
