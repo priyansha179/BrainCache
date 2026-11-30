@@ -16,9 +16,21 @@ export default function TabLayout() {
   if (isLoading) return <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}><ActivityIndicator color={colors.primary} /></View>;
   if (!isAuthenticated) return <Redirect href="/(auth)/login" />;
   return <Tabs screenOptions={{
-    headerShown: false, tabBarActiveTintColor: colors.primary, tabBarInactiveTintColor: colors.muted,
-    tabBarLabelStyle: { fontSize: 10, fontWeight: '600', marginBottom: 5 },
-    tabBarStyle: { height: 70, paddingTop: 9, paddingBottom: 8, backgroundColor: colors.surface, borderTopColor: colors.border },
+    headerShown: false,
+    tabBarActiveTintColor: colors.primary,
+    tabBarInactiveTintColor: colors.muted,
+    tabBarLabelStyle: { fontSize: 10, fontWeight: '700', marginBottom: 4 },
+    tabBarIconStyle: { marginTop: 2 },
+    tabBarItemStyle: { paddingVertical: 2 },
+    tabBarStyle: {
+      height: 66,
+      paddingTop: 7,
+      paddingBottom: 7,
+      backgroundColor: colors.surface,
+      borderTopColor: colors.border,
+      borderTopWidth: 1,
+      elevation: 8,
+    },
   }}>
     {tabItems.map((item) => <Tabs.Screen key={item.name} name={item.name} options={{
       title: item.title,
