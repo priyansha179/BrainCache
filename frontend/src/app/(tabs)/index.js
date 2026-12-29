@@ -162,7 +162,7 @@ const styles = StyleSheet.create({
   orangeTone: { backgroundColor: '#FCE3D0' }, yellowTone: { backgroundColor: '#FFF0C5' }, creamTone: { backgroundColor: '#F7EBDD' }, peachTone: { backgroundColor: '#F8DCCB' },
   statSymbol: { fontSize: 19, marginBottom: 8 }, statValue: { color: colors.ink, fontSize: 25, fontWeight: '900' }, statLabel: { color: colors.secondary, fontSize: 9, fontWeight: '700', marginTop: 3 },
   actionGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 11, marginBottom: 26 },
-  workspaceCard: { width: '48%', minHeight: 143, borderRadius: 21, padding: 14, borderWidth: 1, borderColor: 'rgba(160,100,50,0.08)' },
+  workspaceCard: { width: '47%', minHeight: 143, borderRadius: 21, padding: 14, borderWidth: 1, borderColor: 'rgba(160,100,50,0.08)' },
   workspaceArt: { width: 54, height: 54, borderRadius: 18, backgroundColor: 'rgba(255,255,255,0.72)', alignItems: 'center', justifyContent: 'center', marginBottom: 10 },
   workspaceEmoji: { fontSize: 29 }, workspaceTitle: { color: colors.ink, fontSize: 14, fontWeight: '900' }, workspaceDetail: { color: colors.secondary, fontSize: 10, marginTop: 3 }, workspaceArrow: { color: colors.primaryDark, fontSize: 9, fontWeight: '900', marginTop: 10 },
   listCard: { flexDirection: 'row', alignItems: 'center', backgroundColor: colors.surface, borderRadius: radius.md, borderWidth: 1, borderColor: colors.border, padding: 13, marginBottom: 9 },
