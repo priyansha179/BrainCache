@@ -1,21 +1,22 @@
 export const colors = {
-  background: '#F7F6FA',
-  surface: '#FFFFFF',
-  surfaceMuted: '#F0EEF7',
-  primary: '#6557A5',
-  primaryDark: '#4F4389',
-  primarySoft: '#EAE6F7',
-  ink: '#242238',
-  secondary: '#777487',
-  muted: '#A5A2B1',
-  border: '#EAE8F0',
-  success: '#438B70',
-  successSoft: '#E5F3EC',
-  warning: '#B77B38',
-  warningSoft: '#FBF0E1',
-  blue: '#547EAA',
-  blueSoft: '#E8F0F8',
-  danger: '#C26469',
+  // Sage Green + Cream palette
+  background: '#F6F4EA',
+  surface: '#FFFCF5',
+  surfaceMuted: '#EDEFE5',
+  primary: '#718B75',
+  primaryDark: '#526B57',
+  primarySoft: '#E5EBDD',
+  ink: '#29372D',
+  secondary: '#68766B',
+  muted: '#929B8F',
+  border: '#E3E6DA',
+  success: '#5F8067',
+  successSoft: '#E7EFE4',
+  warning: '#A77A45',
+  warningSoft: '#F5EBDD',
+  blue: '#66818A',
+  blueSoft: '#E7EEF0',
+  danger: '#B86F68',
 };
 
 export const spacing = {
@@ -37,7 +38,7 @@ export const radius = {
 
 export const shadow = {
   card: {
-    shadowColor: '#29213F',
+    shadowColor: '#354538',
     shadowOffset: { width: 0, height: 5 },
     shadowOpacity: 0.045,
     shadowRadius: 14,
