@@ -59,6 +59,10 @@ export default function TasksScreen() {
         <Text style={styles.countLabel}>TO DO</Text>
       </View>
     </View>
+    <View style={styles.illustrationBanner}>
+      <View style={{ flex: 1 }}><Text style={styles.bannerEyebrow}>ONE STEP AT A TIME</Text><Text style={styles.bannerTitle}>Make today count.</Text><Text style={styles.bannerSubtitle}>Small wins add up. Keep your momentum going.</Text></View>
+      <View style={styles.taskArt}><Text style={styles.taskEmoji}>📝</Text><Text style={styles.taskCheck}>✓</Text></View>
+    </View>
     <View style={styles.summary}>{statuses.map((s) => <View key={s} style={styles.summaryItem}><Text style={styles.number}>{counts[s]}</Text><Text style={styles.caption}>{s === 'Pending' ? 'To do' : s}</Text></View>)}</View>
     <Pressable onPress={() => openEditor()} style={styles.addButton}><Text style={styles.addText}>＋  Add a task</Text></Pressable>
     <View style={styles.filters}>{['All', ...statuses].map((item) => <Pressable key={item} onPress={() => setFilter(item)} style={[styles.filter, filter === item && styles.filterActive]}><Text style={[styles.filterText, filter === item && styles.filterTextActive]}>{item}</Text></Pressable>)}</View>
@@ -78,6 +82,12 @@ export default function TasksScreen() {
   </Screen>;
 }
 const styles = StyleSheet.create({
+  illustrationBanner: { minHeight: 128, flexDirection: 'row', alignItems: 'center', backgroundColor: '#FFF0C5', borderRadius: 23, padding: 17, marginBottom: 17, overflow: 'hidden' },
+  bannerEyebrow: { color: '#A86B12', fontSize: 8, fontWeight: '900', letterSpacing: 1.2, marginBottom: 7 },
+  bannerTitle: { color: '#4D351A', fontSize: 18, fontWeight: '900' },
+  bannerSubtitle: { color: '#80633A', fontSize: 10, lineHeight: 15, marginTop: 5, maxWidth: 205 },
+  taskArt: { width: 86, height: 86, borderRadius: 25, backgroundColor: '#FFFAE9', alignItems: 'center', justifyContent: 'center', marginLeft: 8 },
+  taskEmoji: { fontSize: 43 }, taskCheck: { position: 'absolute', bottom: 7, right: 8, width: 24, height: 24, borderRadius: 12, overflow: 'hidden', textAlign: 'center', textAlignVertical: 'center', backgroundColor: '#E97832', color: '#FFF', fontWeight: '900' },
   pageHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 },
   pageHeaderText: { flex: 1, paddingRight: 12 },
   countBadge: { minWidth: 62, height: 62, borderRadius: 19, backgroundColor: colors.blueSoft, alignItems: 'center', justifyContent: 'center' },
