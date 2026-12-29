@@ -1,47 +1,38 @@
 export const colors = {
-  // Sage Green + Cream palette
-  background: '#F6F4EA',
-  surface: '#FFFCF5',
-  surfaceMuted: '#EDEFE5',
-  primary: '#718B75',
-  primaryDark: '#526B57',
-  primarySoft: '#E5EBDD',
-  ink: '#29372D',
-  secondary: '#68766B',
-  muted: '#929B8F',
-  border: '#E3E6DA',
-  success: '#5F8067',
-  successSoft: '#E7EFE4',
-  warning: '#A77A45',
-  warningSoft: '#F5EBDD',
-  blue: '#66818A',
-  blueSoft: '#E7EEF0',
-  danger: '#B86F68',
+  // Warm Orange + Sunshine Yellow palette
+  background: '#FFF8EF',
+  surface: '#FFFEFA',
+  surfaceMuted: '#FFF0D9',
+  primary: '#E97832',
+  primaryDark: '#B94D1C',
+  primarySoft: '#FCE5D4',
+  ink: '#38291F',
+  secondary: '#806A59',
+  muted: '#AD9A88',
+  border: '#F0DFCC',
+  success: '#56805C',
+  successSoft: '#E7F1E4',
+  warning: '#C27A1B',
+  warningSoft: '#FFF0CE',
+  blue: '#738A9A',
+  blueSoft: '#EAF0F3',
+  danger: '#C65E50',
 };
 
 export const spacing = {
-  xs: 4,
-  sm: 8,
-  md: 12,
-  lg: 16,
-  xl: 20,
-  xxl: 24,
-  xxxl: 32,
+  xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, xxxl: 32,
 };
 
 export const radius = {
-  sm: 10,
-  md: 16,
-  lg: 22,
-  pill: 999,
+  sm: 10, md: 16, lg: 22, pill: 999,
 };
 
 export const shadow = {
   card: {
-    shadowColor: '#354538',
-    shadowOffset: { width: 0, height: 5 },
-    shadowOpacity: 0.045,
-    shadowRadius: 14,
-    elevation: 2,
+    shadowColor: '#7A4525',
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.08,
+    shadowRadius: 16,
+    elevation: 3,
   },
 };

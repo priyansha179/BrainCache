@@ -58,6 +58,10 @@ export default function NotesScreen() {
         <Text style={styles.countLabel}>SAVED</Text>
       </View>
     </View>
+    <View style={styles.illustrationBanner}>
+      <View style={{ flex: 1 }}><Text style={styles.bannerEyebrow}>YOUR LITTLE LIBRARY</Text><Text style={styles.bannerTitle}>Ideas worth keeping.</Text><Text style={styles.bannerSubtitle}>A home for every thought, plan and spark of inspiration.</Text></View>
+      <View style={styles.bookStack}><Text style={styles.bookEmoji}>📚</Text><Text style={styles.bookSpark}>✦</Text></View>
+    </View>
     <TextInput value={query} onChangeText={setQuery} placeholder="⌕  Search your notes..." placeholderTextColor={colors.muted} style={styles.search} />
     <Pressable onPress={() => openEditor()} style={styles.addButton}><Text style={styles.addText}>＋  Create a note</Text></Pressable>
     <SectionHeading title="All notes" action={`${notes.length} saved`} />
@@ -79,6 +83,12 @@ export default function NotesScreen() {
   </Screen>;
 }
 const styles = StyleSheet.create({
+  illustrationBanner: { minHeight: 128, flexDirection: 'row', alignItems: 'center', backgroundColor: '#FCE3D0', borderRadius: 23, padding: 17, marginBottom: 17, overflow: 'hidden' },
+  bannerEyebrow: { color: '#A94C1D', fontSize: 8, fontWeight: '900', letterSpacing: 1.2, marginBottom: 7 },
+  bannerTitle: { color: '#472B1C', fontSize: 18, fontWeight: '900' },
+  bannerSubtitle: { color: '#80553A', fontSize: 10, lineHeight: 15, marginTop: 5, maxWidth: 205 },
+  bookStack: { width: 90, height: 90, borderRadius: 25, backgroundColor: '#FFF3DF', alignItems: 'center', justifyContent: 'center', marginLeft: 8 },
+  bookEmoji: { fontSize: 48 }, bookSpark: { position: 'absolute', top: 7, right: 10, color: '#E97832', fontSize: 18 },
   pageHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 },
   pageHeaderText: { flex: 1, paddingRight: 12 },
   countBadge: { minWidth: 62, height: 62, borderRadius: 19, backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' },

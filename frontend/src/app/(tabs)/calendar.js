@@ -364,6 +364,15 @@ export default function CalendarScreen() {
         </Pressable>
       </View>
 
+      <View style={styles.clockBanner}>
+        <View style={{ flex: 1 }}>
+          <Text style={styles.clockEyebrow}>MAKE TIME FOR WHAT MATTERS</Text>
+          <Text style={styles.clockTitle}>Your time, beautifully planned.</Text>
+          <Text style={styles.clockSubtitle}>A little planning makes room for more living.</Text>
+        </View>
+        <View style={styles.clockArt}><Text style={styles.clockEmoji}>⏰</Text><Text style={styles.clockSpark}>✦</Text></View>
+      </View>
+
       <Surface style={styles.calendarCard}>
         <View style={styles.monthHeader}>
           <View>
@@ -684,6 +693,12 @@ export default function CalendarScreen() {
 }
 
 const styles = StyleSheet.create({
+  clockBanner: { minHeight: 128, flexDirection: 'row', alignItems: 'center', backgroundColor: '#FFF0C5', borderRadius: 23, padding: 17, marginBottom: 18, overflow: 'hidden' },
+  clockEyebrow: { color: '#A86B12', fontSize: 8, fontWeight: '900', letterSpacing: 1.1, marginBottom: 7 },
+  clockTitle: { color: '#4D351A', fontSize: 17, fontWeight: '900', maxWidth: 205 },
+  clockSubtitle: { color: '#80633A', fontSize: 10, lineHeight: 15, marginTop: 5, maxWidth: 205 },
+  clockArt: { width: 86, height: 86, borderRadius: 27, backgroundColor: '#FFFAE9', alignItems: 'center', justifyContent: 'center', marginLeft: 8 },
+  clockEmoji: { fontSize: 46 }, clockSpark: { position: 'absolute', top: 6, right: 9, color: '#E97832', fontSize: 17 },
   header: {
     flexDirection: 'row',
     justifyContent: 'space-between',

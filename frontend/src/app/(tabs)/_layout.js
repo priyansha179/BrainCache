@@ -5,9 +5,9 @@ import { colors } from '../../constants/theme';
 
 const tabItems = [
   { name: 'index', title: 'Home', glyph: '⌂' },
-  { name: 'notes', title: 'Notes', glyph: '▤' },
-  { name: 'tasks', title: 'Tasks', glyph: '✓' },
-  { name: 'calendar', title: 'Calendar', glyph: '▦' },
+  { name: 'notes', title: 'Notes', glyph: '📚' },
+  { name: 'tasks', title: 'Tasks', glyph: '📋' },
+  { name: 'calendar', title: 'Calendar', glyph: '⏰' },
   { name: 'ai', title: 'Ask AI', glyph: '✧' },
 ];
 
@@ -22,7 +22,7 @@ export default function TabLayout() {
   }}>
     {tabItems.map((item) => <Tabs.Screen key={item.name} name={item.name} options={{
       title: item.title,
-      tabBarIcon: ({ color }) => <Text style={{ color, fontSize: 21, lineHeight: 24 }}>{item.glyph}</Text>,
+      tabBarIcon: ({ color }) => <Text style={{ color, fontSize: 19, lineHeight: 24 }}>{item.glyph}</Text>,
     }} />)}
   </Tabs>;
 }
